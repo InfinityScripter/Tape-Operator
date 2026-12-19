@@ -64,4 +64,4 @@
 
 ## Лицензия
 
-MIT _([LICENSE](https://github.com/Kirlovon/Tape-Operator/blob/main/LICENSE) файл)_
+MITNC-1.0 для правок InfinityScripter; upstream — MIT _([LICENSE](LICENSE) файл)_
